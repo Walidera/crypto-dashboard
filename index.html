@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crypto Bot Dashboard</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<div class="header">
+  <h1>📊 Crypto Bot Dashboard</h1>
+  <p>Real-time tracking + Telegram Alerts</p>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Bitcoin</h2>
+    <p id="btc-price">$0</p>
+    <div id="btc-chart" class="chart"></div>
+
+    <div class="alert-box">
+      <input id="btc-target" placeholder="Enter price">
+      <button onclick="setAlert('bitcoin')">Set Alert</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Ethereum</h2>
+    <p id="eth-price">$0</p>
+    <div id="eth-chart" class="chart"></div>
+
+    <div class="alert-box">
+      <input id="eth-target" placeholder="Enter price">
+      <button onclick="setAlert('ethereum')">Set Alert</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Solana</h2>
+    <p id="sol-price">$0</p>
+    <div id="sol-chart" class="chart"></div>
+
+    <div class="alert-box">
+      <input id="sol-target" placeholder="Enter price">
+      <button onclick="setAlert('solana')">Set Alert</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- IMPORTANT -->
+<script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
